@@ -1,0 +1,21 @@
+tray_icon = "./icon.png"
+
+[theme]
+mode = "dark"
+color_theme = "blue"
+
+[hotkeys]
+show_window = "ctrl+alt+a"
+toggle_theme = "ctrl+alt+t"
+
+[apps.notepad]
+name = "记事本"
+path = "notepad.exe"
+process = "notepad.exe"
+icon = "path/to/notepad/icon.png"
+
+[apps.chrome]
+name = "Chrome"
+path = "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+process = "chrome.exe"
+icon = "path/to/chrome/icon.png"
